@@ -1,0 +1,8 @@
+# robots.txt for games.ai.studio
+# Powered by Google AI Studio static hosting
+
+User-agent: *
+Allow: /
+
+# Canonical Sitemaps
+Sitemap: https://games.ai.studio/sitemap.xml

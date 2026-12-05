@@ -1,0 +1,6 @@
+{
+  "name": "Free Online Games & News",
+  "description": "Play the best free online HTML5 games instantly in your browser with no download required, and read the latest gaming news and guides.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
